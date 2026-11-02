@@ -5,6 +5,7 @@
 #   GATE=t101  network probes from a job, and a second machine as the peer (T-101)
 #   GATE=t102  an artifact upload from a machine of the agent image (T-102)
 #   GATE=t103  a missing image, an agent that exits, and an agent that acquires nothing (T-103)
+#   GATE=xcode the app's tests on the pilot profile, with the simulator booted first
 #   GATE=sim   a diagnostic of the iOS simulator in a job of the pilot profile
 #   GATE=long  long jobs that run while the controller or Orchard restarts, or while the cluster
 #              agent token changes (T-104, T-105); LONG_SECONDS sets the length (default 900)
@@ -70,3 +71,12 @@ steps:
         agents: {queue: orchard-test}
         command: .buildkite/gate/sim.sh
         timeout_in_minutes: 15
+
+  - group: ":xcode: app tests with a booted simulator"
+    if: build.env("GATE") == "xcode"
+    steps:
+      - label: "build and test, simulator booted first"
+        agents: {queue: orchard-test}
+        command: .buildkite/gate/xcode-preboot.sh
+        artifact_paths: [build/screenshots/*.png]
+        timeout_in_minutes: 30
