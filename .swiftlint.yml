@@ -5,7 +5,6 @@ included:
 excluded:
   - build
 opt_in_rules:
-  - empty_count
   - explicit_init
   - first_where
   - sorted_imports
