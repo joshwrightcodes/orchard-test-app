@@ -16,6 +16,21 @@ if ! command -v mise >/dev/null 2>&1; then
   export PATH="${bin}:${PATH}"
 fi
 
+echo "--- :github: Request a GitHub token"
+# mise verifies the GitHub artifact attestation of SwiftFormat through the GitHub API. Without a token, GitHub
+# rate-limits the shared IP of the hosted agents. Buildkite gives the job a token for this repository that is valid
+# for one hour; .github/workflows/buildkite-token.yml limits it to contents: read. The redactor hides it in the log.
+body=$(jq -n --arg repo "$BUILDKITE_REPO" \
+  '{repo_url: $repo, workflow: "buildkite-token.yml", permissions: {contents: "read"}}')
+response=$(curl --fail-with-body --silent --show-error --retry 3 \
+  -K <(printf 'header = "Authorization: Token %s"\n' "$BUILDKITE_AGENT_ACCESS_TOKEN") \
+  -H "Content-Type: application/json" --data "$body" \
+  "${BUILDKITE_AGENT_ENDPOINT}/jobs/${BUILDKITE_JOB_ID}/github_workflow_access_token")
+printf '%s' "$response" | buildkite-agent redactor add --format json
+GITHUB_TOKEN=$(jq --exit-status --raw-output '.token' <<<"$response")
+export GITHUB_TOKEN
+unset response
+
 echo "--- :swift: Install SwiftFormat"
 mise install github:nicklockwood/SwiftFormat
 echo "+++ :swift: Lint"

@@ -2,8 +2,10 @@
 # Xcode is not a mise tool: install the Xcode version that README.md names.
 
 [settings]
-# Install only what mise.lock pins, with its checksums.
+# Install only what mise.lock pins, with its checksums. `mise lock` also verifies the provenance of each release on the
+# machine that writes the lock.
 locked = true
+locked_verify_provenance = true
 lockfile_platforms = ["linux-x64", "macos-arm64"]
 
 [tools]
