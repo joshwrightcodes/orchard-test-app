@@ -1,6 +1,5 @@
-import Testing
-
 @testable import OrchardTestApp
+import Testing
 
 struct CounterTests {
   @Test func startsAtZero() {

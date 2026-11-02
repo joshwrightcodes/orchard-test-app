@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Lints the Swift code on a Buildkite hosted Linux agent: installs a pinned mise, then SwiftLint from mise.lock.
-# The mise version and its checksum come from the SHASUMS256.txt of the mise release. Update both together.
+# Checks the format of the Swift code on a Buildkite hosted Linux agent with SwiftFormat from mise.lock.
+# The hosted image has mise. If an image has no mise, the script installs a pinned mise. The version and its checksum
+# come from the SHASUMS256.txt of the mise release. Update both together.
 set -euo pipefail
 mise_version=2026.10.24
 mise_sha256=be97dbac1c0b1fe08bd8c0cf01690f4273ea9aa02ad766b98d4e20c43eb9059d
@@ -15,7 +16,7 @@ if ! command -v mise >/dev/null 2>&1; then
   export PATH="${bin}:${PATH}"
 fi
 
-echo "--- :swift: Install SwiftLint"
-mise install aqua:realm/SwiftLint
+echo "--- :swift: Install SwiftFormat"
+mise install github:nicklockwood/SwiftFormat
 echo "+++ :swift: Lint"
 mise run lint

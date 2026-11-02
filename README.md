@@ -16,7 +16,7 @@ If a screenshot is missing, or it shows a different label, the build is not corr
 ## Requirements
 
 - Xcode 27.2, with the iOS 27.2 simulator runtime.
-- [mise](https://mise.jdx.dev). It installs SwiftLint and XcodeGen at the versions in `mise.lock`.
+- [mise](https://mise.jdx.dev). It installs SwiftFormat and XcodeGen at the versions in `mise.lock`.
 
 ## Build and test
 
@@ -43,7 +43,7 @@ The script exports the screenshots also when a test fails.
 
 | Step | Queue | Does |
 |---|---|---|
-| Lint | `linux-small`, a Buildkite hosted Linux agent | Installs mise and SwiftLint, then runs `mise run lint` |
+| Lint | `linux-small`, a Buildkite hosted Linux agent | Installs SwiftFormat with mise, then runs `mise run lint` (`swiftformat --lint`) |
 | Build and test | `orchard-test`, a temporary macOS VM from the Orchard controller | Runs `scripts/test.sh`, then uploads the screenshots |
 
 The Build and test step waits until the Orchard controller runs.

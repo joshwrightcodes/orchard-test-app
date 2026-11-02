@@ -7,17 +7,23 @@ locked = true
 lockfile_platforms = ["linux-x64", "macos-arm64"]
 
 [tools]
-"aqua:realm/SwiftLint" = "0.65.1"
+# SwiftFormat, not SwiftLint: the SwiftLint Linux binary needs SourceKit from a Swift toolchain, and the hosted Linux
+# image has none. SwiftFormat parses the code itself.
+"github:nicklockwood/SwiftFormat" = "0.64.5"
 # XcodeGen runs on macOS only. CI does not run it: the generated project is committed.
 "aqua:yonaskolb/XcodeGen" = { version = "2.46.0", os = ["macos"] }
+
+[tasks.format]
+description = "Format the Swift code"
+run = "swiftformat ."
 
 [tasks.generate]
 description = "Generate OrchardTestApp.xcodeproj from project.yml"
 run = "xcodegen generate --spec project.yml"
 
 [tasks.lint]
-description = "Lint the Swift code"
-run = "swiftlint lint --strict --quiet"
+description = "Check the format of the Swift code (swiftformat --lint)"
+run = "swiftformat --lint ."
 
 [tasks.test]
 description = "Build the app and run the unit and UI tests on an iOS simulator, then export the screenshots"

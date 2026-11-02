@@ -1,0 +1,5 @@
+# SwiftFormat options. `mise run format` applies them, and `mise run lint` checks them.
+--swiftversion 6.0
+--indent 2
+--maxwidth 120
+--exclude build,OrchardTestApp.xcodeproj
