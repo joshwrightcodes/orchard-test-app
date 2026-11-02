@@ -1,19 +1,63 @@
-# Steps of the orchard-test-app pipeline. buildkite-terraform sets the first step, which uploads this file on the
-# linux-small queue with a sparse checkout of .buildkite/.
+# Release-gate jobs of bk-agent-stack-orchard (T-101 to T-105), on the release-gate branch only.
+# buildkite-terraform sets the first step, which uploads this file on the linux-small queue with a
+# sparse checkout of .buildkite/. A build picks its group with the build environment variable GATE:
+#
+#   GATE=t101  network probes from a job, and a second machine as the peer (T-101)
+#   GATE=t102  an artifact upload from a machine of the agent image (T-102)
+#   GATE=t103  a missing image, an agent that exits, and an agent that acquires nothing (T-103)
+#   GATE=long  long jobs that run while the controller or Orchard restarts, or while the cluster
+#              agent token changes (T-104, T-105); LONG_SECONDS sets the length (default 900)
+#
+# The tag `image` selects the profile of the controller under test. The jobs of T-103 fail on
+# purpose, so they soft-fail and the build records what each job page says.
 steps:
-  - label: ":swift: Lint"
-    key: lint
-    agents:
-      queue: linux-small
-    command: .buildkite/lint.sh
-    timeout_in_minutes: 10
+  - group: ":satellite: T-101 network probes"
+    if: build.env("GATE") == "t101"
+    steps:
+      - label: "peer machine"
+        key: t101-peer
+        agents: {queue: orchard-test, image: agent}
+        command: .buildkite/gate/peer.sh
+        timeout_in_minutes: 20
+      - label: "probe the host, the LAN, and the peer"
+        key: t101-probe
+        agents: {queue: orchard-test, image: agent}
+        command: .buildkite/gate/probe.sh
+        timeout_in_minutes: 20
 
-  # The Orchard controller runs this step in a temporary macOS VM. The step waits until the controller runs.
-  - label: ":xcode: Build and test"
-    key: test
-    agents:
-      queue: orchard-test
-    command: scripts/test.sh
-    artifact_paths:
-      - build/screenshots/*.png
-    timeout_in_minutes: 30
+  - group: ":package: T-102 artifact upload"
+    if: build.env("GATE") == "t102"
+    steps:
+      - label: "upload an artifact"
+        agents: {queue: orchard-test, image: agent}
+        command: mkdir -p gate && date -u > gate/release-gate.txt && sw_vers >> gate/release-gate.txt
+        artifact_paths: [gate/release-gate.txt]
+        timeout_in_minutes: 10
+
+  - group: ":boom: T-103 failures"
+    if: build.env("GATE") == "t103"
+    steps:
+      - label: "image that does not exist"
+        agents: {queue: orchard-test, image: missing}
+        command: echo "this job must never run"
+        soft_fail: true
+        timeout_in_minutes: 20
+      - label: "agent that exits"
+        agents: {queue: orchard-test, image: exits}
+        command: echo "this job must never run"
+        soft_fail: true
+        timeout_in_minutes: 20
+      - label: "agent that acquires nothing"
+        agents: {queue: orchard-test, image: unreachable}
+        command: echo "this job must never run"
+        soft_fail: true
+        timeout_in_minutes: 20
+
+  - group: ":hourglass: T-104 and T-105 long jobs"
+    if: build.env("GATE") == "long"
+    steps:
+      - label: "long job %n"
+        agents: {queue: orchard-test, image: agent}
+        parallelism: 2
+        command: .buildkite/gate/long.sh
+        timeout_in_minutes: 40
