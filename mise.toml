@@ -1,0 +1,28 @@
+# Tool versions for local work and CI, and the tasks that CI runs. Renovate updates the versions.
+# Xcode is not a mise tool: install the Xcode version that README.md names.
+
+[settings]
+# Install only what mise.lock pins, with its checksums.
+locked = true
+lockfile_platforms = ["linux-x64", "macos-arm64"]
+
+[tools]
+"aqua:realm/SwiftLint" = "0.65.1"
+# XcodeGen runs on macOS only. CI does not run it: the generated project is committed.
+"aqua:yonaskolb/XcodeGen" = { version = "2.46.0", os = ["macos"] }
+
+[tasks.generate]
+description = "Generate OrchardTestApp.xcodeproj from project.yml"
+run = "xcodegen generate --spec project.yml"
+
+[tasks.lint]
+description = "Lint the Swift code"
+run = "swiftlint lint --strict --quiet"
+
+[tasks.test]
+description = "Build the app and run the unit and UI tests on an iOS simulator, then export the screenshots"
+run = "scripts/test.sh"
+
+[tasks."lock:check"]
+description = "Fail if mise.lock does not match mise.toml"
+run = ["mise lock", "git diff --exit-code -- mise.lock"]

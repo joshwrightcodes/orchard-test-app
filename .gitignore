@@ -1,0 +1,5 @@
+# Build output of scripts/test.sh: DerivedData, the result bundle and the screenshots.
+build/
+xcuserdata/
+*.xcuserstate
+.DS_Store

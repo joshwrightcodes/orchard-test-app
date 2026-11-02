@@ -1,0 +1,57 @@
+# XcodeGen spec. Run `mise run generate` after a change, and commit the generated OrchardTestApp.xcodeproj.
+name: OrchardTestApp
+options:
+  bundleIdPrefix: io.github.joshwrightcodes
+  deploymentTarget:
+    iOS: "27.2"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    # Simulator builds only: no signing.
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGN_IDENTITY: ""
+targets:
+  OrchardTestApp:
+    type: application
+    platform: iOS
+    sources: [OrchardTestApp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.joshwrightcodes.OrchardTestApp
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
+        INFOPLIST_KEY_CFBundleDisplayName: Orchard Test
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+  OrchardTestAppTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [OrchardTestAppTests]
+    dependencies:
+      - target: OrchardTestApp
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+  OrchardTestAppUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [OrchardTestAppUITests]
+    dependencies:
+      - target: OrchardTestApp
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: OrchardTestApp
+schemes:
+  OrchardTestApp:
+    build:
+      targets:
+        OrchardTestApp: all
+    test:
+      gatherCoverageData: false
+      targets:
+        - OrchardTestAppTests
+        - OrchardTestAppUITests
