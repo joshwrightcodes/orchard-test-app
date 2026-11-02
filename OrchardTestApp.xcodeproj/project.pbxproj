@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		31E7C1038D15FAD30A45C0F5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF5EC15AFC650BF41879F32D /* ContentView.swift */; };
+		3C7084B162C7AE42E393F674 /* CounterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7C8B716F3C1FC9D949B630 /* CounterTests.swift */; };
+		805515AC32808D9F4FBB8C1F /* OrchardTestAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8544E80A0D4A6D3B94D7BB60 /* OrchardTestAppApp.swift */; };
+		A4694F9AAF2EBFB11C16C412 /* Counter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1D3119A1C1B55E7C7C711A /* Counter.swift */; };
+		DEB7362CC6D1604280772ED4 /* TapUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B52897CC51C3632E5B50FCF5 /* TapUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7D6E26ED567F0DEB015677A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 75FC0D74642600778566B532 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B7330915E4C2E9083AAA016;
+			remoteInfo = OrchardTestApp;
+		};
+		FB2B4B4E0F1E38C851D2E581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 75FC0D74642600778566B532 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B7330915E4C2E9083AAA016;
+			remoteInfo = OrchardTestApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3E1D00885A3D95A82988D91F /* OrchardTestApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OrchardTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49D5571F35387EE2FC60E107 /* OrchardTestAppTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OrchardTestAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8544E80A0D4A6D3B94D7BB60 /* OrchardTestAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrchardTestAppApp.swift; sourceTree = "<group>"; };
+		8B1D3119A1C1B55E7C7C711A /* Counter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Counter.swift; sourceTree = "<group>"; };
+		B52897CC51C3632E5B50FCF5 /* TapUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapUITests.swift; sourceTree = "<group>"; };
+		BF5EC15AFC650BF41879F32D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C8CAD05079BBBD430DD174E6 /* OrchardTestAppUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OrchardTestAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE7C8B716F3C1FC9D949B630 /* CounterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		480F53A15C528F2AEEA81BDD /* OrchardTestAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				DE7C8B716F3C1FC9D949B630 /* CounterTests.swift */,
+			);
+			path = OrchardTestAppTests;
+			sourceTree = "<group>";
+		};
+		931C733D08EAF32FECF7B086 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3E1D00885A3D95A82988D91F /* OrchardTestApp.app */,
+				49D5571F35387EE2FC60E107 /* OrchardTestAppTests.xctest */,
+				C8CAD05079BBBD430DD174E6 /* OrchardTestAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D4717405007FA37EA24BA3C2 /* OrchardTestAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				B52897CC51C3632E5B50FCF5 /* TapUITests.swift */,
+			);
+			path = OrchardTestAppUITests;
+			sourceTree = "<group>";
+		};
+		D91CF8546F3D2DAB323ECE6B /* OrchardTestApp */ = {
+			isa = PBXGroup;
+			children = (
+				BF5EC15AFC650BF41879F32D /* ContentView.swift */,
+				8B1D3119A1C1B55E7C7C711A /* Counter.swift */,
+				8544E80A0D4A6D3B94D7BB60 /* OrchardTestAppApp.swift */,
+			);
+			path = OrchardTestApp;
+			sourceTree = "<group>";
+		};
+		F960A318A23AC94053382381 = {
+			isa = PBXGroup;
+			children = (
+				D91CF8546F3D2DAB323ECE6B /* OrchardTestApp */,
+				480F53A15C528F2AEEA81BDD /* OrchardTestAppTests */,
+				D4717405007FA37EA24BA3C2 /* OrchardTestAppUITests */,
+				931C733D08EAF32FECF7B086 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B7330915E4C2E9083AAA016 /* OrchardTestApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79F2497B7A510932491D6F5B /* Build configuration list for PBXNativeTarget "OrchardTestApp" */;
+			buildPhases = (
+				49D330B0A92A222DDB356D01 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OrchardTestApp;
+			packageProductDependencies = (
+			);
+			productName = OrchardTestApp;
+			productReference = 3E1D00885A3D95A82988D91F /* OrchardTestApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		38BD2F344D1F500BEB22BC64 /* OrchardTestAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB8415361383AAEF56476626 /* Build configuration list for PBXNativeTarget "OrchardTestAppUITests" */;
+			buildPhases = (
+				AB4089E710EBD06C710203BA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				49D3308E66A89641E40D3EA1 /* PBXTargetDependency */,
+			);
+			name = OrchardTestAppUITests;
+			packageProductDependencies = (
+			);
+			productName = OrchardTestAppUITests;
+			productReference = C8CAD05079BBBD430DD174E6 /* OrchardTestAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		3F5B3B372154E12330C2437D /* OrchardTestAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A359141DED43FFB2D164D73 /* Build configuration list for PBXNativeTarget "OrchardTestAppTests" */;
+			buildPhases = (
+				B4C9A2FEA59DEC824089814A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5C0598FB40383EF30D865B69 /* PBXTargetDependency */,
+			);
+			name = OrchardTestAppTests;
+			packageProductDependencies = (
+			);
+			productName = OrchardTestAppTests;
+			productReference = 49D5571F35387EE2FC60E107 /* OrchardTestAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		75FC0D74642600778566B532 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					38BD2F344D1F500BEB22BC64 = {
+						TestTargetID = 1B7330915E4C2E9083AAA016;
+					};
+				};
+			};
+			buildConfigurationList = B9F238E4E7DA7C83ECDAD440 /* Build configuration list for PBXProject "OrchardTestApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F960A318A23AC94053382381;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 931C733D08EAF32FECF7B086 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B7330915E4C2E9083AAA016 /* OrchardTestApp */,
+				3F5B3B372154E12330C2437D /* OrchardTestAppTests */,
+				38BD2F344D1F500BEB22BC64 /* OrchardTestAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		49D330B0A92A222DDB356D01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31E7C1038D15FAD30A45C0F5 /* ContentView.swift in Sources */,
+				A4694F9AAF2EBFB11C16C412 /* Counter.swift in Sources */,
+				805515AC32808D9F4FBB8C1F /* OrchardTestAppApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB4089E710EBD06C710203BA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEB7362CC6D1604280772ED4 /* TapUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4C9A2FEA59DEC824089814A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C7084B162C7AE42E393F674 /* CounterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		49D3308E66A89641E40D3EA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B7330915E4C2E9083AAA016 /* OrchardTestApp */;
+			targetProxy = 7D6E26ED567F0DEB015677A3 /* PBXContainerItemProxy */;
+		};
+		5C0598FB40383EF30D865B69 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B7330915E4C2E9083AAA016 /* OrchardTestApp */;
+			targetProxy = FB2B4B4E0F1E38C851D2E581 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4FCFC42D627E4C6572D018F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		52EB6E3CD7800AD4DA6706A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Orchard Test";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.joshwrightcodes.OrchardTestApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A0F8BF05F9D3FD80DD461485 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B30E472BD9E01D4F42D1F698 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.joshwrightcodes.OrchardTestAppUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OrchardTestApp;
+			};
+			name = Debug;
+		};
+		DB780C0036A5642862771A23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.joshwrightcodes.OrchardTestAppUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OrchardTestApp;
+			};
+			name = Release;
+		};
+		F9994F048EE904762E625372 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Orchard Test";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.joshwrightcodes.OrchardTestApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F9EE73C26D7AF2E803192C7D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.joshwrightcodes.OrchardTestAppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrchardTestApp.app/OrchardTestApp";
+			};
+			name = Debug;
+		};
+		FE5E17FA25772B6BEDA5C2A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.joshwrightcodes.OrchardTestAppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrchardTestApp.app/OrchardTestApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A359141DED43FFB2D164D73 /* Build configuration list for PBXNativeTarget "OrchardTestAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9EE73C26D7AF2E803192C7D /* Debug */,
+				FE5E17FA25772B6BEDA5C2A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		79F2497B7A510932491D6F5B /* Build configuration list for PBXNativeTarget "OrchardTestApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9994F048EE904762E625372 /* Debug */,
+				52EB6E3CD7800AD4DA6706A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B9F238E4E7DA7C83ECDAD440 /* Build configuration list for PBXProject "OrchardTestApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0F8BF05F9D3FD80DD461485 /* Debug */,
+				4FCFC42D627E4C6572D018F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB8415361383AAEF56476626 /* Build configuration list for PBXNativeTarget "OrchardTestAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B30E472BD9E01D4F42D1F698 /* Debug */,
+				DB780C0036A5642862771A23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 75FC0D74642600778566B532 /* Project object */;
+}

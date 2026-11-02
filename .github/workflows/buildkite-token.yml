@@ -1,0 +1,12 @@
+# Buildkite reads only the top-level permissions map of this file. It is the policy for the short-lived GitHub token
+# that a job of the orchard-test-app pipeline requests (.buildkite/lint.sh). Buildkite does not run this workflow.
+# The manual trigger and the job only make the file a valid GitHub Actions workflow. The job does nothing.
+name: Buildkite token policy
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  policy-only:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This file is the permission policy of the Buildkite GitHub token. It has no work to do."

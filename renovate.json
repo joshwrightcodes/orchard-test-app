@@ -1,0 +1,30 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    ":semanticCommits",
+    ":semanticCommitScope(deps)"
+  ],
+  "timezone": "Australia/Sydney",
+  "schedule": [
+    "before 9am on monday"
+  ],
+  "minimumReleaseAge": "7 days",
+  "internalChecksFilter": "strict",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": [
+      "before 9am on the first day of the month"
+    ]
+  },
+  "packageRules": [
+    {
+      "description": "SwiftLint and XcodeGen in mise.toml and mise.lock: one PR",
+      "matchManagers": [
+        "mise"
+      ],
+      "groupName": "tools",
+      "semanticCommitType": "chore"
+    }
+  ]
+}

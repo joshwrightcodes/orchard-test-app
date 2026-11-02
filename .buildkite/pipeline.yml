@@ -1,0 +1,19 @@
+# Steps of the orchard-test-app pipeline. buildkite-terraform sets the first step, which uploads this file on the
+# linux-small queue with a sparse checkout of .buildkite/.
+steps:
+  - label: ":swift: Lint"
+    key: lint
+    agents:
+      queue: linux-small
+    command: .buildkite/lint.sh
+    timeout_in_minutes: 10
+
+  # The Orchard controller runs this step in a temporary macOS VM. The step waits until the controller runs.
+  - label: ":xcode: Build and test"
+    key: test
+    agents:
+      queue: orchard-test
+    command: scripts/test.sh
+    artifact_paths:
+      - build/screenshots/*.png
+    timeout_in_minutes: 30
