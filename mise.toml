@@ -11,9 +11,9 @@ lockfile_platforms = ["linux-x64", "macos-arm64"]
 [tools]
 # SwiftFormat, not SwiftLint: the SwiftLint Linux binary needs SourceKit from a Swift toolchain, and the hosted Linux
 # image has none. SwiftFormat parses the code itself.
-"github:nicklockwood/SwiftFormat" = "0.64.5"
+"github:nicklockwood/SwiftFormat" = "0.64.8"
 # XcodeGen runs on macOS only. CI does not run it: the generated project is committed.
-"aqua:yonaskolb/XcodeGen" = { version = "2.46.0", os = ["macos"] }
+"aqua:yonaskolb/XcodeGen" = { version = "2.49.1", os = ["macos"] }
 
 [tasks.format]
 description = "Format the Swift code"
