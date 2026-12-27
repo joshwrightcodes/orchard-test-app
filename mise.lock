@@ -3,29 +3,29 @@
 lockfile_version = 3
 
 [[tools."aqua:yonaskolb/XcodeGen"]]
-version = "2.46.0"
+version = "2.49.1"
 backend = "aqua:yonaskolb/XcodeGen"
-specifiers = ["2.46.0"]
+specifiers = ["2.49.1"]
 
 [tools."aqua:yonaskolb/XcodeGen"."platforms.macos-arm64"]
-checksum = "sha256:4d9e34b62172d645eed6457cac13fc222569974098ef4ee9c3368bedf0196806"
+checksum = "sha256:85a9fc411a8d0c1679093b9cd56f6cc4d6b360758eb8a0819cc730e10730f63b"
 checksum_source = "mise-versions"
-url = "https://github.com/yonaskolb/XcodeGen/releases/download/2.46.0/xcodegen.zip"
-url_api = "https://api.github.com/repos/yonaskolb/XcodeGen/releases/assets/478866069"
+url = "https://github.com/yonaskolb/XcodeGen/releases/download/2.49.1/xcodegen.zip"
+url_api = "https://api.github.com/repos/yonaskolb/XcodeGen/releases/assets/862487951"
 
 [[tools."github:nicklockwood/SwiftFormat"]]
-version = "0.64.5"
+version = "0.64.8"
 backend = "github:nicklockwood/SwiftFormat"
-specifiers = ["0.64.5"]
+specifiers = ["0.64.8"]
 
 [tools."github:nicklockwood/SwiftFormat"."platforms.linux-x64"]
-checksum = "sha256:56c50d955903cfedbe28996a70e7551a873cdb6dfa5e416d9332925c455ab365"
+checksum = "sha256:948ceac1e546861725c884027d67af936ceeea0e28ef52d269893e625559ce32"
 checksum_source = "mise-versions"
-url = "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.5/swiftformat_linux.zip"
-url_api = "https://api.github.com/repos/nicklockwood/SwiftFormat/releases/assets/695931756"
+url = "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/swiftformat_linux.zip"
+url_api = "https://api.github.com/repos/nicklockwood/SwiftFormat/releases/assets/842326350"
 
 [tools."github:nicklockwood/SwiftFormat"."platforms.macos-arm64"]
-checksum = "sha256:ec017c91fdd46233e5a22dc43ff9564a3cc4b37023d3b4681b6c7d7b781de113"
+checksum = "sha256:0e72c4bbd35c795723fcb1d9baf672eecac1a9569fed1bd8afc2f79f0c0ce67b"
 checksum_source = "mise-versions"
-url = "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.5/swiftformat.zip"
-url_api = "https://api.github.com/repos/nicklockwood/SwiftFormat/releases/assets/695931753"
+url = "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/swiftformat.zip"
+url_api = "https://api.github.com/repos/nicklockwood/SwiftFormat/releases/assets/842326351"
